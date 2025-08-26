@@ -10,6 +10,7 @@ export default defineConfig({
     alias: {
       '@': path.resolve(__dirname, './src'),
       '@shared': path.resolve(__dirname, 'src/shared'),
+      '@auth': path.resolve(__dirname, 'src/auth'),
     },
   },
 })
