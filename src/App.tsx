@@ -1,7 +1,12 @@
+import { ModeToggle } from './components/DarkModeToggle'
+
 function App() {
   return (
     <>
-      <div className='text-4xl'>Hello</div>
+      <div className='text-4xl'>
+        Hello
+        <ModeToggle />
+      </div>
     </>
   )
 }
